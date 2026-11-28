@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.efi binary
+*.aml binary
+*.dmg binary
+*.zip binary
+*.icns binary
+*.png binary

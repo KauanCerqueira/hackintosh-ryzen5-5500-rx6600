@@ -1,0 +1,13 @@
+# lixo de sistema
+.DS_Store
+._*
+Thumbs.db
+System Volume Information/
+.Spotlight-V100/
+
+# nada de dado pessoal por engano
+*.bak
+*.bak-*
+panic.txt
+opencore-*.txt
+!logs/*.txt
